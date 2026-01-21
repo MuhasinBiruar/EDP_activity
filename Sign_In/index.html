@@ -9,21 +9,42 @@
 <body class="flex flex-row m-auto bg-[url('/public/pexels-felix-mittermeier-956981.jpg')] bg-no-repeat bg-cover justify-center 
 items-center h-screen w-screen
 ">
-    <div id="signPage" class="flex flex-col transition-all duration-999 
+    <video autoplay loop muted playsinline class="absolute inset-0 h-full w-full object-cover z-[-1]">
+        <source src="../public/9860816-hd_1920_1080_30fps.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <form id="signPage" class="flex flex-col transition-all duration-500
     drop-shadow-2xl drop-shadow-blue-300
-     bg-white/25 rounded-lg w-[20%] h-[30%] 
+     bg-white/35 rounded-lg w-full h-[50%] overflow-auto md:w-[55%] md:h-[40%] xl:w-[23%] xl:h-[35%] translate-y-full opacity-0
     items-center p-2
     ">
     <div class="flex flex-row align-left justify-start ">
         <h1 class="text-2xl font-bold text-white">Sign In</h1>
     </div>
     
-    <div class="flex flex-col gap-4 justify-center scale-140 mt-25">
-    <button type="" id="signInBtn" class="hover:bg-blue-600/60 border-white border-1 drop-shadow-lg hover:drop-shadow-black
-    transition-all duration-400 rounded-lg cursor-pointer w-30 text-white">Sign In</button>
-    <button type="" id="signUpBtn" class="hover:bg-blue-600/60 border-white text-white border-1 drop-shadow-lg hover:drop-shadow-black
-    transition-all duration-400 rounded-lg cursor-pointer w-30">Sign Up</button>
+    <div class="flex flex-col gap-1 justify-center scale-120 mt-5   md:overflow-y-visible">
+        <!-- Email -->
+        <span class="font-bold text-white">Email</span>
+        <input id="email" type="email" class="border rounded-lg bg-white" placeholder="example@mail.com"/>
+        <span id="email_error" class="text-red-500 text-xs hidden text-center font-bold underline">Must have a valid email</span>
+
+        <!-- Password -->
+        <span class="font-bold text-white mt-2">Password</span>
+        <input id="password" type="password" class="border rounded-lg bg-white" placeholder="Sample1#"/>
+        <span id="password_error" class="text-red-500 text-xs text-center font-bold underline"></span>
+
+        <button type="submit" id="submitBtn" class="mt-4 hover:bg-blue-600/60 border-white border-1 drop-shadow-lg hover:drop-shadow-black
+        transition-all duration-400 rounded-lg cursor-pointer w-30 text-white">Submit</button>
+
+        <button id="backBtn" type="button" class="mt-4 hover:bg-blue-600/60 border-white border-1 drop-shadow-lg hover:drop-shadow-black
+        transition-all duration-400 rounded-lg cursor-pointer w-30 text-white">Back</button>
+        
     </div>
-    </div>
+</form>
+
+
+    
+    <script src="app.js"></script>
 </body>
 </html>
